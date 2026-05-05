@@ -121,9 +121,17 @@ export function importPhotos(path, limit, type) {
             uid: uid(),
             src: fullPath,
             name: undefined,
-            caption: "Tuberculosis advocates and survivors gather at Union Pub in Washington, D.C. after lobbying Congress for increased tuberculosis funding. March 3, 2026.",
+            caption: undefined,
             type: type
         })
     }
     return images
+}
+
+export function importPhoto(path, caption) {
+    return {
+        uid: uid(),
+        src: path,
+        caption: caption,
+    }
 }
